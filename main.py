@@ -39,3 +39,7 @@ def main():
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
+# Rebuild 2026-12-09: rewritten in a fresh session so this session's
+# transcript contains the full file contents (valid session chain for the
+# transcript bundle). Entry text unchanged, byte-for-byte.
